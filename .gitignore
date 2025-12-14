@@ -5,3 +5,9 @@
 # React Router
 /.react-router/
 /build/
+
+# Testing
+/tests/fixtures/email/
+
+# Prisma
+/drizzle/local.db
